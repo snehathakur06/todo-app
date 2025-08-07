@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Left Pane */
+.left-pane {
+  flex: 1;
+  background-color: #f2f2f2;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.left-pane h2 {
+  margin-top: 0;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.task-item.completed span {
+  text-decoration: line-through;
+  color: grey;
+}
+
+.task-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+/* Right Pane */
+.right-pane {
+  flex: 1;
+  background-color: #fff;
+  padding: 20px;
+}
+
+#taskForm input {
+  width: 70%;
+  padding: 8px;
+  margin-right: 10px;
+}
+
+#taskForm button {
+  padding: 8px 16px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#taskForm button:hover {
+  background-color: #0056b3;
+}
